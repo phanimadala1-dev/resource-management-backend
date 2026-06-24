@@ -1,0 +1,56 @@
+## Ignore Visual Studio temporary files, build results, and
+## user-specific settings.
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.user-servicing
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Mono auto generated files
+*.pidb
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2015/2017 cache directory
+.vs/
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[BuildSource]
+
+# OpenCover
+pdf/
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# User Secrets (if any)
+secrets.json
+appsettings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
